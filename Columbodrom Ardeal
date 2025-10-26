@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Columbodrom Ardeal - Savu Ioan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Columbodrom Ardeal</h1>
+    <p>de Savu Ioan</p>
+    <nav>
+      <a href="#despre">Despre mine</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="despre">
+    <h2>Despre mine</h2>
+    <div class="content">
+      <img src="poza-columbodrom.jpg" alt="Columbodrom Ardeal">
+      <p>
+        Mă numesc <strong>Savu Ioan</strong> și sunt fondatorul <strong>Columbodromului Ardeal</strong>.  
+        Pasiunea mea pentru porumbei voiajori a început din copilărie și s-a transformat într-un proiect dedicat performanței, disciplinei și dragostei pentru aceste păsări extraordinare.  
+        În cadrul Columbodromului Ardeal oferim condiții excelente pentru antrenament, competiții și îngrijire.
+      </p>
+    </div>
+  </section>
+
+  <section id="galerie">
+    <h2>Galerie foto</h2>
+    <div class="galerie">
+      <img src="poza1.jpg" alt="Porumbel 1">
+      <img src="poza2.jpg" alt="Porumbel 2">
+      <img src="poza3.jpg" alt="Columbodromul Ardeal">
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Pentru informații, înscrieri sau colaborări, mă poți contacta:</p>
+    <ul>
+      <li>📞 Telefon: <strong>07xx xxx xxx</strong></li>
+      <li>📧 Email: <a href="mailto:contact@columbodromardeal.ro">contact@columbodromardeal.ro</a></li>
+      <li>📍 Locație: Ardeal, România</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Columbodrom Ardeal - Savu Ioan. Toate drepturile rezervate.</p>
+  </footer>
+
+</body>
+</html>
